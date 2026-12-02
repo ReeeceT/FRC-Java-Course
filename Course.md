@@ -1,12 +1,3 @@
-## **Resources**
-
-FRC Software: https://frcsoftware.org/learning-course/
-
-WPILib:       https://docs.wpilib.org/en/stable/docs/zero-to-robot/introduction.html
-
-W3Schools:    https://www.w3schools.com/
-
-
 # **Section 0 - Software Tools**
 
 ## [VSCode IDE](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/vscode-basics.html)
