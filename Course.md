@@ -2,7 +2,7 @@
 
 ## [VSCode IDE](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/vscode-basics.html)
 
-  **Knowledge goals:**
+    **Knowledge goals:**
 
 An IDE is just a text editor with additional functionality tailored towards development.
 
@@ -10,7 +10,7 @@ An IDE is just a text editor with additional functionality tailored towards deve
 
 ## [Introduction to Git and Github](https://www.w3schools.com/git/git\_intro.asp)
 
-  **Knowledge goals:**
+    **Knowledge goals:**
 
 A repository is a collection of folders and files under Git management, usually used for tracking and saving code.
 
@@ -20,7 +20,7 @@ Your local repository is stored on your computer, no internet required. The remo
 
 ## [Using Git in VSCode](https://frcsoftware.org/learning-course/stage0/git/)
 
-  **Project1**
+    **Project1**
 Write a .txt in VSCode, then use git in the interface provided by VSCode to create a local repository with different versions of that text. Switch between versions.
 
 
@@ -30,7 +30,8 @@ Write a .txt in VSCode, then use git in the interface provided by VSCode to crea
 
 ## [Debugging](https://frcsoftware.org/learning-course/stage0/debugging/)
 
-  **Project1** - Printing stored robot data to a console, alongside using git for version control on a local repo.
+    **Project1** 
+Printing stored robot data to a console, alongside using git for version control on a local repo.
 
 ## LinkToLesson2
 
