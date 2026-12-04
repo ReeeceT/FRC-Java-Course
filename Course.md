@@ -58,9 +58,7 @@ Project3
 
 # **Section 3 - Object-Oriented Programming (Go through this with the students)**
 
-## LinkToLesson1
 
-Project1
 
 ## LinkToLesson2
 
@@ -69,3 +67,14 @@ Project2
 ## LinkToLesson3
 
 Project3
+
+
+
+# **Section 4 - Basic Periodic Kitbot**
+
+## [Robot Basics](https://frcsoftware.org/learning-course/stage1/stage1a/getting-started/)
+
+## [Robot Drivetrain](https://frcsoftware.org/learning-course/stage1/stage1a/kitbot-drivetrain/)
+
+**Project1**: Get a robot driving via controller during Teleoperated mode
+
