@@ -1,6 +1,6 @@
 # FRC-Java-Course
 
-A course designed for FRC students interested in programming. This course assumes zero prior knowledge to programming or the FRC WPILib ecosystem.
+A compilation of lessons/resources from various sites, structured in a subjectively optimal way. This course assumes zero prior knowledge to programming or the FRC WPILib ecosystem.
 
 ## **Resources**
 
