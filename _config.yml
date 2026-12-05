@@ -1,3 +1,9 @@
-theme: jekyll-theme-minimal
-title: 
+title: FRC Java Course
 description: Compilation of different materials for teaching Java in the context of FRC
+
+plugins:
+- jekyll-remote-theme
+
+# theme: jekyll-theme-minimal
+remote_theme: pages-themes/architect@v0.2.0
+
