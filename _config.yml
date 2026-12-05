@@ -1,5 +1,5 @@
 title: FRC Java Course
-description: Compilation of different materials for teaching Java in the context of FRC
+description: A compilation of different materials for teaching Java in the context of FRC
 
 plugins:
 - jekyll-remote-theme
